@@ -110,12 +110,12 @@ export function Contact() {
                     linkedin.com/in/Bhargavi Mun
                   </span>
                 </a>
-                <a href="https://github.com/bhargavi-mun" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
+                <a href="https://github.com/bhargavi-04407" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Github className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    github.com/bhargavi-mun
+                    github.com/bhargavi-04407
                   </span>
                 </a>
               </div>
