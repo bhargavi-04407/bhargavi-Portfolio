@@ -16,7 +16,7 @@ const projects = [
     title: "AI-Powered Medical Assistant",
     description: "A healthcare chatbot leveraging Natural Language Processing and Machine Learning to help patients describe symptoms, get preliminary assessments, and connect with appropriate medical resources.",
     tags: ["TensorFlow", "NLP", "Keras", "Firebase"],
-    codeUrl: "#",
+    codeUrl: "https://github.com/bhargavi-04407/Medilexica-Gen-AI",
     demoUrl: "#",
   },
   {
