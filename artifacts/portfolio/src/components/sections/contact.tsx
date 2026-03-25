@@ -3,7 +3,7 @@ import { motion } from "framer-motion"
 import { useForm } from "react-hook-form"
 import { z } from "zod"
 import { zodResolver } from "@hookform/resolvers/zod"
-import { Mail, Linkedin, Github, Send } from "lucide-react"
+import { Mail, Linkedin, Github, Send, Phone, MapPin } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
@@ -78,28 +78,44 @@ export function Contact() {
             <div>
               <h3 className="text-2xl font-bold font-display mb-6">Contact Information</h3>
               <div className="space-y-6">
-                <a href="mailto:bhargavi@example.com" className="flex items-center gap-4 group">
+                <div className="flex items-center gap-4">
+                  <div className="p-3 rounded-xl bg-primary/10 text-primary">
+                    <MapPin className="w-6 h-6" />
+                  </div>
+                  <span className="text-lg text-muted-foreground">
+                    Hubballi, Karnataka, India
+                  </span>
+                </div>
+                <a href="tel:+919380408023" className="flex items-center gap-4 group">
+                  <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                    <Phone className="w-6 h-6" />
+                  </div>
+                  <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
+                    +91-9380408023
+                  </span>
+                </a>
+                <a href="mailto:bhargumunvalli@gmail.com" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Mail className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    bhargavi@example.com
+                    bhargumunvalli@gmail.com
                   </span>
                 </a>
-                <a href="https://linkedin.com/in/bhargavi" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
+                <a href="https://linkedin.com/in/Bhargavi-Mun" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Linkedin className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    linkedin.com/in/bhargavi
+                    linkedin.com/in/Bhargavi Mun
                   </span>
                 </a>
-                <a href="https://github.com/bhargavi" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
+                <a href="https://github.com/bhargavi-mun" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Github className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    github.com/bhargavi
+                    github.com/bhargavi-mun
                   </span>
                 </a>
               </div>
