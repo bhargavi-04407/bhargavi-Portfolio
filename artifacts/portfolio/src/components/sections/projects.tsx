@@ -9,7 +9,7 @@ const projects = [
     title: "Smart Study Planner",
     description: "An AI-powered study planning tool that generates personalized study schedules based on exam dates, subject difficulty, and learning patterns. Helps students optimize their preparation time.",
     tags: ["Python", "AI/ML", "NLP"],
-    codeUrl: "#",
+    codeUrl: "https://github.com/bhargavi-04407/studio-study",
     demoUrl: "#",
   },
   {
