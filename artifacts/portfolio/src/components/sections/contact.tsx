@@ -102,12 +102,12 @@ export function Contact() {
                     bhargumunvalli@gmail.com
                   </span>
                 </a>
-                <a href="https://linkedin.com/in/Bhargavi-Mun" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
+                <a href="https://linkedin.com/in/Bhargavi-Munavalli" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Linkedin className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    linkedin.com/in/Bhargavi Mun
+                    linkedin.com/in/Bhargavi Munavalli
                   </span>
                 </a>
                 <a href="https://github.com/bhargavi-04407" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
