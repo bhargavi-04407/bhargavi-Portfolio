@@ -17,7 +17,7 @@ const projects = [
     description: "A healthcare chatbot leveraging Natural Language Processing and Machine Learning to help patients describe symptoms, get preliminary assessments, and connect with appropriate medical resources.",
     tags: ["TensorFlow", "NLP", "Keras", "Firebase"],
     codeUrl: "https://github.com/bhargavi-04407/Medilexica-Gen-AI",
-    demoUrl: "#",
+    demoUrl: "https://health-ai-assistant.vercel.app",
   },
   {
     title: "Care Plus",
