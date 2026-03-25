@@ -23,8 +23,8 @@ const projects = [
     title: "Care Plus",
     description: "A comprehensive health and wellness tracking application that uses machine learning algorithms to provide personalized health recommendations and monitor patient progress over time.",
     tags: ["Python", "Scikit-learn", "Firebase", "Full-stack"],
-    codeUrl: "#",
-    demoUrl: "#",
+    codeUrl: "",
+    demoUrl: "",
   },
 ]
 
@@ -74,20 +74,26 @@ export function Projects() {
                     ))}
                   </div>
                 </CardContent>
-                <CardFooter className="pt-6 border-t border-border/50 gap-4">
-                  <Button variant="outline" size="sm" className="flex-1" asChild>
-                    <a href={project.codeUrl} target="_blank" rel="noopener noreferrer">
-                      <Github className="mr-2 h-4 w-4" />
-                      View Code
-                    </a>
-                  </Button>
-                  <Button size="sm" className="flex-1" asChild>
-                    <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
-                      <ExternalLink className="mr-2 h-4 w-4" />
-                      Live Demo
-                    </a>
-                  </Button>
-                </CardFooter>
+                {(project.codeUrl || project.demoUrl) && (
+                  <CardFooter className="pt-6 border-t border-border/50 gap-4">
+                    {project.codeUrl && (
+                      <Button variant="outline" size="sm" className="flex-1" asChild>
+                        <a href={project.codeUrl} target="_blank" rel="noopener noreferrer">
+                          <Github className="mr-2 h-4 w-4" />
+                          View Code
+                        </a>
+                      </Button>
+                    )}
+                    {project.demoUrl && (
+                      <Button size="sm" className="flex-1" asChild>
+                        <a href={project.demoUrl} target="_blank" rel="noopener noreferrer">
+                          <ExternalLink className="mr-2 h-4 w-4" />
+                          Live Demo
+                        </a>
+                      </Button>
+                    )}
+                  </CardFooter>
+                )}
               </Card>
             </motion.div>
           ))}
