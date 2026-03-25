@@ -1,0 +1,84 @@
+Create a modern, professional, and visually elegant personal portfolio website for an AI/ML student named "Bhargavi G Munavalli".
+
+🎯 Design Requirements:
+- Clean, minimal, and premium UI (inspired by Apple / modern SaaS websites)
+- Smooth animations and transitions (use Framer Motion or CSS animations)
+- Soft color palette (white, light grey, with accent color like violet/blue gradient)
+- Glassmorphism or subtle shadow cards
+- Fully responsive (mobile + desktop)
+- Sticky navbar with smooth scrolling
+- Section reveal animations on scroll
+
+🧩 Tech Stack:
+- React (with Vite)
+- Tailwind CSS for styling
+- Framer Motion for animations
+- Use modern component structure
+- Icons from Lucide-react
+
+📌 Sections to Include:
+
+1. Hero Section:
+- Name: Bhargavi G Munavalli
+- Title: "AI & Machine Learning Enthusiast"
+- Short tagline: "Building intelligent solutions for real-world problems"
+- Animated gradient background or particles
+- Call-to-action buttons: "View Projects" and "Contact Me"
+
+2. About Me:
+- Use a clean card layout
+- Content:
+"I am an Artificial Intelligence & Machine Learning enthusiast currently pursuing a B.E. in Computer Science and Design Engineering with a specialization in AI & ML. My passion lies in building AI-driven applications and scalable software systems that address real-world challenges, particularly in healthcare and productivity domains.
+
+I have actively participated in national and college-level hackathons, where I developed innovative solutions under tight deadlines, collaborated with diverse cross-functional teams, and achieved winning and runner-up positions."
+
+3. Technical Skills:
+- Display as animated skill cards or progress bars
+- Categories:
+  - Programming: Python
+  - AI/ML: TensorFlow, Scikit-learn, NLP, Keras
+  - Backend & Database: Firebase
+  - Web: Full-stack Development
+  - Tools: Git, REST APIs, DSA
+
+4. Projects Section (Card Layout with Hover Effects):
+Include 3 projects:
+
+- Smart Study Planner
+- AI-Powered Medical Assistant
+- Care Plus
+
+Each project card should have:
+- Title
+- Short description
+- Tech stack tags
+- Hover animation
+- Buttons: "View Code" and "Live Demo"
+
+5. Achievements Section:
+- Timeline or animated list
+- Include:
+  - Winner – National Hackathon
+  - Runner-up – College Hackathon
+  - Multiple hackathon participations
+
+6. Contact Section:
+- Email, LinkedIn, GitHub
+- Contact form (name, email, message)
+- Add social icons with hover animation
+
+7. Footer:
+- Simple, elegant footer with name and copyright
+
+✨ Extra Features:
+- Dark/Light mode toggle
+- Smooth scrolling
+- Cursor glow or subtle interactive effects
+- Loading animation on page start
+
+📦 Output:
+- Provide full working React code
+- Proper folder structure
+- Instructions to run (npm install, npm run dev)
+
+Make sure the design feels premium, modern, and visually impressive with smooth animations.

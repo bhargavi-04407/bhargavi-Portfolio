@@ -1,0 +1,15 @@
+packages:
+  "framer-motion": "For page transitions, scroll-reveals, and smooth animations"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility to efficiently merge Tailwind CSS classes"
+  "react-hook-form": "For building the contact form"
+  "@hookform/resolvers": "For Zod validation integration with react-hook-form"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-mesh.png"
+    description: "A dark premium abstract gradient mesh background in deep violet, indigo, and soft blue with subtle light leaks and a glassmorphism feel."
+    aspect_ratio: "16:9"
+
+notes:
+  - The application is a single-page static portfolio.
+  - Form submission simulates an API call and shows a success toast.
