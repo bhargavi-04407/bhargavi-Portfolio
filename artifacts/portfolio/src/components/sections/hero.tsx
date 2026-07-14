@@ -1,6 +1,7 @@
 import { motion } from "framer-motion"
 import { ArrowRight, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { personalInfo } from "@/data/portfolio"
 
 export function Hero() {
   return (
@@ -31,7 +32,7 @@ export function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
-              Available for opportunities
+              {personalInfo.availability}
             </motion.div>
 
             <motion.h1
@@ -40,8 +41,8 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="font-display text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-foreground mb-6"
             >
-              Bhargavi G <br className="md:hidden" />
-              <span className="text-gradient">Munavalli</span>
+              {personalInfo.name} <br className="md:hidden" />
+              <span className="text-gradient">{personalInfo.lastName}</span>
             </motion.h1>
 
             <motion.p
@@ -50,7 +51,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="mt-4 max-w-2xl mx-auto lg:mx-0 text-xl md:text-2xl font-medium text-foreground"
             >
-              AI & Machine Learning Enthusiast
+              {personalInfo.title}
             </motion.p>
 
             <motion.p
@@ -59,7 +60,7 @@ export function Hero() {
               transition={{ duration: 0.5, delay: 0.4 }}
               className="mt-4 max-w-2xl mx-auto lg:mx-0 text-lg text-muted-foreground"
             >
-              Building intelligent solutions for real-world problems.
+              {personalInfo.subtitle}
             </motion.p>
 
             <motion.div
@@ -83,7 +84,7 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* 3D Avatar Column */}
+          {/* Avatar Column */}
           <div className="relative order-1 lg:order-2 flex justify-center items-center">
             {/* Glowing gradient background / ring */}
             <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 to-blue-500/30 blur-3xl rounded-full w-[300px] h-[300px] lg:w-[450px] lg:h-[450px] mx-auto opacity-60 mix-blend-screen animate-pulse" />
@@ -123,8 +124,8 @@ export function Hero() {
             >
               <div className="absolute inset-0 rounded-inherit border border-white/20 z-20 pointer-events-none" />
               <img
-                src={`${import.meta.env.BASE_URL}images/avatar-3d.png`}
-                alt="3D Avatar"
+                src={`${import.meta.env.BASE_URL}${personalInfo.photoUrl}`}
+                alt="Profile Image"
                 className="w-full h-full object-cover"
               />
             </motion.div>

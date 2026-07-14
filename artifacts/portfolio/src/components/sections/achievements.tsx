@@ -1,30 +1,6 @@
 import { motion } from "framer-motion"
-import { Trophy, Medal, Star } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
-
-const achievements = [
-  {
-    icon: Trophy,
-    title: "Winner – National Hackathon",
-    description: "Secured first place at a prestigious national-level hackathon for developing an innovative AI-driven solution to a complex problem.",
-    color: "text-yellow-500",
-    bgColor: "bg-yellow-500/10",
-  },
-  {
-    icon: Medal,
-    title: "Runner-up – College Hackathon",
-    description: "Achieved second place at a highly competitive college-level technical hackathon, demonstrating rapid prototyping and teamwork.",
-    color: "text-slate-400",
-    bgColor: "bg-slate-400/10",
-  },
-  {
-    icon: Star,
-    title: "Multiple Hackathon Participations",
-    description: "Active participation in 5+ national and state-level hackathons, consistently building and pitching technical products under 24-48 hour constraints.",
-    color: "text-primary",
-    bgColor: "bg-primary/10",
-  },
-]
+import { achievementsData as achievements } from "@/data/portfolio"
 
 export function Achievements() {
   return (

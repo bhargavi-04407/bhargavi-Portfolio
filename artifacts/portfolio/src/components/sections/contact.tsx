@@ -9,6 +9,7 @@ import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Button } from "@/components/ui/button"
 import { useToast } from "@/hooks/use-toast"
+import { contactInfo } from "@/data/portfolio"
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -33,15 +34,22 @@ export function Contact() {
 
   const onSubmit = async (data: ContactFormValues) => {
     setIsSubmitting(true)
-    // Simulate API call
-    await new Promise((resolve) => setTimeout(resolve, 1500))
-    console.log("Form Data:", data)
+    
+    // Construct mailto URL
+    const subject = encodeURIComponent(`Portfolio Contact from ${data.name}`)
+    const body = encodeURIComponent(
+      `Name: ${data.name}\nEmail: ${data.email}\n\nMessage:\n${data.message}`
+    )
+    
+    // Open Gmail directly in a new tab
+    window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=bhargumunvalli@gmail.com&su=${subject}&body=${body}`, '_blank')
+
     setIsSubmitting(false)
     reset()
     
     toast({
-      title: "Message sent successfully!",
-      description: "Thank you for reaching out. I'll get back to you soon.",
+      title: "Opening email client...",
+      description: "Your default email app should open to send the message.",
     })
   }
 
@@ -83,39 +91,39 @@ export function Contact() {
                     <MapPin className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground">
-                    Hubballi, Karnataka, India
+                    {contactInfo.location}
                   </span>
                 </div>
-                <a href="tel:+919380408023" className="flex items-center gap-4 group">
+                <a href={`tel:${contactInfo.phone.replace(/[^0-9+]/g, '')}`} className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Phone className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    +91-9380408023
+                    {contactInfo.phone}
                   </span>
                 </a>
-                <a href="mailto:bhargumunvalli@gmail.com" className="flex items-center gap-4 group">
+                <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${contactInfo.email}`} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Mail className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    bhargumunvalli@gmail.com
+                    {contactInfo.email}
                   </span>
                 </a>
-                <a href="https://linkedin.com/in/Bhargavi-Munavalli" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
+                <a href={contactInfo.linkedin.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Linkedin className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    linkedin.com/in/Bhargavi Munavalli
+                    {contactInfo.linkedin.label}
                   </span>
                 </a>
-                <a href="https://github.com/bhargavi-04407" target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
+                <a href={contactInfo.github.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4 group">
                   <div className="p-3 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Github className="w-6 h-6" />
                   </div>
                   <span className="text-lg text-muted-foreground group-hover:text-foreground transition-colors">
-                    github.com/bhargavi-04407
+                    {contactInfo.github.label}
                   </span>
                 </a>
               </div>
